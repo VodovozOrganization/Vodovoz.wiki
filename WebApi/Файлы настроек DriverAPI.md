@@ -43,6 +43,16 @@
 * `UserID` - имя пользователя для подключения
 * `Password` - пароль
 
+### Секция SmsPaymentServiceAPI
+
+* `ApiBase` - базовый URL для доступа к эндпоинтам SmsPaymentService
+* `SendPaymentEndpointURI` - относительный адрес до эндпоинта для инициирования отправки СМС на оплату
+
+### Секция FCMAPI
+
+* `ApiBase` - базовый URL для доступа к эндпоинтам Firebase Cloud Messaging 
+* `SendPaymentEndpointURI` - относительный адрес эндпоинта отправки PUSH-сообщения
+
 ### Параметр AllowedHosts
 
 Хосты, которым разрешено подключение к серверу
