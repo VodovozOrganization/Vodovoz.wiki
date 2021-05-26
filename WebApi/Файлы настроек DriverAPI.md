@@ -51,7 +51,7 @@
 ### Секция FCMAPI
 
 * `ApiBase` - базовый URL для доступа к эндпоинтам Firebase Cloud Messaging 
-* `SendPaymentEndpointURI` - относительный адрес эндпоинта отправки PUSH-сообщения
+* `SendPushNotificationEndpointURI` - относительный адрес эндпоинта отправки PUSH-сообщения
 * `AppId` - идентификатор отправителя сообщения
 * `AccessToken` - токен доступа к сервису отправки PUSH сообщений
 
