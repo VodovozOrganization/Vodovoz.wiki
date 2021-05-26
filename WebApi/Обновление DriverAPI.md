@@ -2,7 +2,7 @@
 
 На VisualStudio выбираем DriverAPI, нажимаем правой кнопкой мыши и выбираем Publish
 
-![Пункт Publish](DriverAPI Publish.png)
+![Пункт Publish](images/DriverAPI_Publish.png)
 
 Если в целях публикации отсутствует папка, то создаем новую через `+ New`
 
