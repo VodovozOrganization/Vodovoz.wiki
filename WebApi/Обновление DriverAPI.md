@@ -8,7 +8,7 @@
 
 В открывшемся окне выбираем Folder
 
-![Цель публикации Folder](PublishTarget Folder.png)
+![Цель публикации Folder](PublishTarget_Folder.png)
 
 И нажимаем `Finish`
 
@@ -16,13 +16,13 @@
 
 Настраиваем публикацию выбирая в Deployment Mode - Self-Contained
 
-![Deployment Mode - Self-Contained](Publish Self-Contained.png)
+![Deployment Mode - Self-Contained](Publish_Self-Contained.png)
 
 Нажимаем `Publish`
 
 После завершения публикации нажимаем на текст справа от нажписи Target Location
 
-![Publish Target Location](PublishTarget Location.png)
+![Publish Target Location](PublishTarget_Location.png)
 
 Копируем все файлы и переносим во временную папку на сервере
 
