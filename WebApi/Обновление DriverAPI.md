@@ -6,6 +6,8 @@
 
 Если в целях публикации отсутствует папка, то создаем новую через `+ New`
 
+![+ New](images/PublishTarget_New.png)
+
 В открывшемся окне выбираем Folder
 
 ![Цель публикации Folder](images/PublishTarget_Folder.png)
