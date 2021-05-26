@@ -8,7 +8,7 @@
 
 В открывшемся окне выбираем Folder
 
-![Цель публикации Folder](PublishTarget_Folder.png)
+![Цель публикации Folder](images/PublishTarget_Folder.png)
 
 И нажимаем `Finish`
 
@@ -16,13 +16,13 @@
 
 Настраиваем публикацию выбирая в Deployment Mode - Self-Contained
 
-![Deployment Mode - Self-Contained](Publish_Self-Contained.png)
+![Deployment Mode - Self-Contained](images/Publish_Self-Contained.png)
 
 Нажимаем `Publish`
 
 После завершения публикации нажимаем на текст справа от нажписи Target Location
 
-![Publish Target Location](PublishTarget_Location.png)
+![Publish Target Location](images/PublishTarget_Location.png)
 
 Копируем все файлы и переносим во временную папку на сервере
 
@@ -30,7 +30,7 @@
 
 В диспетчере IIS выбираем обновляемый сайт, нажимаем на него правой кнопкой мыши и выбираем пункт `Остановить`
 
-![Остановить запустить сайт](StartStopSite.png)
+![Остановить запустить сайт](images/StartStopSite.png)
 
 Очищаем C:\inetpub\DriversAPI от содержимого
 Копируем содержимое временной папки в C:\inetpub\DriversAPI
